@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release of DevFlux SDK
 - Full TypeScript support with comprehensive type definitions
-- `DevPressClient` class with methods for interacting with dev.to API
+- `DevFluxClient` class with methods for interacting with dev.to API
 - Support for fetching articles with various filters and pagination
 - Methods for fetching articles by username, tag, ID, and path
 - Support for top, fresh, and rising articles

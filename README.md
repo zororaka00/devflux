@@ -36,10 +36,10 @@ pnpm add devflux
 ## Quick Start
 
 ```typescript
-import { DevPressClient } from 'devflux';
+import { DevFluxClient } from 'devflux';
 
 // Create a client instance
-const client = new DevPressClient();
+const client = new DevFluxClient();
 
 // Fetch articles
 const articles = await client.getArticles({ per_page: 10 });
@@ -52,7 +52,7 @@ console.log(articles[0].title);
 ### Fetch Articles by Username
 
 ```typescript
-const client = new DevPressClient();
+const client = new DevFluxClient();
 
 // Get all articles by a specific user
 const articles = await client.getArticlesByUsername('zororaka', {
@@ -68,7 +68,7 @@ articles.forEach(article => {
 ### Fetch Articles by Tag
 
 ```typescript
-const client = new DevPressClient();
+const client = new DevFluxClient();
 
 // Get articles tagged with 'javascript'
 const jsArticles = await client.getArticlesByTag('javascript', {
@@ -79,7 +79,7 @@ const jsArticles = await client.getArticlesByTag('javascript', {
 ### Fetch Top Articles
 
 ```typescript
-const client = new DevPressClient();
+const client = new DevFluxClient();
 
 // Get top articles from the last 7 days
 const topWeekly = await client.getTopArticles(7);
@@ -94,7 +94,7 @@ const topAllTime = await client.getTopArticles(Infinity);
 ### Fetch a Specific Article
 
 ```typescript
-const client = new DevPressClient();
+const client = new DevFluxClient();
 
 // By article ID
 const article = await client.getArticleById(123456);
@@ -110,7 +110,7 @@ console.log(article.url);
 ### Pagination Support
 
 ```typescript
-const client = new DevPressClient();
+const client = new DevFluxClient();
 
 // Get paginated results with metadata
 const response = await client.getArticlesPaginated({
@@ -127,7 +127,7 @@ console.log(response.perPage); // Items per page
 ### Fetch Fresh or Rising Articles
 
 ```typescript
-const client = new DevPressClient();
+const client = new DevFluxClient();
 
 // Get recently published articles
 const freshArticles = await client.getFreshArticles();
@@ -138,17 +138,17 @@ const risingArticles = await client.getRisingArticles();
 
 ## API Reference
 
-### `DevPressClient`
+### `DevFluxClient`
 
 The main client class for interacting with the dev.to API.
 
 #### Constructor
 
 ```typescript
-new DevPressClient()
+new DevFluxClient()
 ```
 
-Creates a new DevPress client instance. No configuration needed - works out of the box!
+Creates a new DevFlux client instance. No configuration needed - works out of the box!
 
 #### Methods
 
@@ -201,7 +201,7 @@ Fetches trending articles.
 
 ## TypeScript Types
 
-DevPress exports comprehensive TypeScript types:
+DevFlux exports comprehensive TypeScript types:
 
 ```typescript
 import type {
@@ -236,7 +236,7 @@ Wrapper for paginated results with metadata.
 
 ## Error Handling
 
-DevPress throws errors when API requests fail:
+DevFlux throws errors when API requests fail:
 
 ```typescript
 try {

@@ -1,25 +1,25 @@
 import type { Article, ArticleQueryParams, PaginatedResponse } from './types';
 
 /**
- * DevPress - A TypeScript client for the dev.to API
+ * DevFlux - A TypeScript client for the dev.to API
  * 
  * @example
  * ```typescript
- * import { DevPressClient } from 'devflux';
+ * import { DevFluxClient } from 'devflux';
  * 
- * const client = new DevPressClient();
+ * const client = new DevFluxClient();
  * const articles = await client.getArticles({ per_page: 10 });
  * ```
  */
-export class DevPressClient {
+export class DevFluxClient {
     private readonly baseUrl = 'https://dev.to/api';
 
     /**
-     * Creates a new DevPress client instance
+     * Creates a new DevFlux client instance
      * 
      * @example
      * ```typescript
-     * const client = new DevPressClient();
+     * const client = new DevFluxClient();
      * const articles = await client.getArticles();
      * ```
      */
@@ -53,7 +53,7 @@ export class DevPressClient {
         });
 
         if (!response.ok) {
-            throw new Error(`DevPress API Error: ${response.status} ${response.statusText}`);
+            throw new Error(`DevFlux API Error: ${response.status} ${response.statusText}`);
         }
 
         return response.json();

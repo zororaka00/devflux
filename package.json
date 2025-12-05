@@ -1,6 +1,6 @@
 {
   "name": "devflux",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A TypeScript SDK for the dev.to API with full type safety and comprehensive documentation",
   "main": "dist/index.cjs",
   "module": "dist/index.mjs",

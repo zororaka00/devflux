@@ -1,11 +1,11 @@
 /**
- * Basic usage examples for DevPress SDK
+ * Basic usage examples for DevFlux SDK
  * 
- * This file demonstrates common use cases for the DevPress library.
+ * This file demonstrates common use cases for the DevFlux library.
  * Run with: npx tsx examples/basic-usage.ts
  */
 
-import { DevPressClient } from '../src/index';
+import { DevFluxClient } from '../src/index';
 import type { Article } from '../src/types';
 
 /**
@@ -14,7 +14,7 @@ import type { Article } from '../src/types';
 async function fetchLatestArticles() {
     console.log('\n=== Example 1: Fetch Latest Articles ===\n');
 
-    const client = new DevPressClient();
+    const client = new DevFluxClient();
     const articles = await client.getArticles({ per_page: 5 });
 
     articles.forEach((article, index) => {
@@ -31,7 +31,7 @@ async function fetchLatestArticles() {
 async function fetchArticlesByUsername() {
     console.log('\n=== Example 2: Fetch Articles by Username ===\n');
 
-    const client = new DevPressClient();
+    const client = new DevFluxClient();
     const articles = await client.getArticlesByUsername('zororaka', {
         page: 1,
         per_page: 5
@@ -53,7 +53,7 @@ async function fetchArticlesByUsername() {
 async function fetchArticlesByTag() {
     console.log('\n=== Example 3: Fetch Articles by Tag ===\n');
 
-    const client = new DevPressClient();
+    const client = new DevFluxClient();
     const articles = await client.getArticlesByTag('typescript', {
         per_page: 5
     });
@@ -73,7 +73,7 @@ async function fetchArticlesByTag() {
 async function fetchTopArticles() {
     console.log('\n=== Example 4: Fetch Top Articles (Last 7 Days) ===\n');
 
-    const client = new DevPressClient();
+    const client = new DevFluxClient();
     const articles = await client.getTopArticles(7, { per_page: 5 });
 
     console.log(`Top ${articles.length} articles from the last week:\n`);
@@ -92,7 +92,7 @@ async function fetchTopArticles() {
 async function fetchArticleById() {
     console.log('\n=== Example 5: Fetch Article by ID ===\n');
 
-    const client = new DevPressClient();
+    const client = new DevFluxClient();
 
     // First, get an article to get its ID
     const articles = await client.getArticles({ per_page: 1 });
@@ -118,7 +118,7 @@ async function fetchArticleById() {
 async function fetchWithPagination() {
     console.log('\n=== Example 6: Fetch with Pagination ===\n');
 
-    const client = new DevPressClient();
+    const client = new DevFluxClient();
     const response = await client.getArticlesPaginated({
         page: 1,
         per_page: 10
@@ -140,7 +140,7 @@ async function fetchWithPagination() {
 async function fetchFreshArticles() {
     console.log('\n=== Example 7: Fetch Fresh Articles ===\n');
 
-    const client = new DevPressClient();
+    const client = new DevFluxClient();
     const articles = await client.getFreshArticles({ per_page: 5 });
 
     console.log(`Found ${articles.length} fresh articles:\n`);
@@ -157,7 +157,7 @@ async function fetchFreshArticles() {
 async function errorHandlingExample() {
     console.log('\n=== Example 8: Error Handling ===\n');
 
-    const client = new DevPressClient();
+    const client = new DevFluxClient();
 
     try {
         // Try to fetch an article with an invalid ID

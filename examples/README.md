@@ -1,6 +1,6 @@
-# DevPress Examples
+# DevFlux Examples
 
-This directory contains usage examples for the DevPress SDK.
+This directory contains usage examples for the DevFlux SDK.
 
 ## Running Examples
 
@@ -53,10 +53,10 @@ Demonstrates common use cases including:
 Feel free to create additional example files in this directory. Follow the pattern:
 
 ```typescript
-import { DevPressClient } from '../src/index';
+import { DevFluxClient } from '../src/index';
 
 async function myExample() {
-  const client = new DevPressClient();
+  const client = new DevFluxClient();
   // Your code here
 }
 
